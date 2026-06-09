@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.local
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+Neo4j-0f4dcb19-Created-2026-06-07.txt
+./Neo4j-0f4dcb19-Created-2026-06-07.txt
+
+READMEOriginal.md
